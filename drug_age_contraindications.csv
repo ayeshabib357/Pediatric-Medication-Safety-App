@@ -1,0 +1,3 @@
+drug,age_min,age_max,contraindication,reference
+Aspirin,0,12,Reye's syndrome risk in viral illness,https://www.fda.gov
+Ibuprofen,0,6,Avoid under 6 months,https://www.fda.gov

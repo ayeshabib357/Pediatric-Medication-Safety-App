@@ -1,0 +1,3 @@
+drug1,drug2,severity,description,reference
+Amoxicillin,Methotrexate,Moderate,Increased methotrexate toxicity risk,https://pubmed.ncbi.nlm.nih.gov/123456
+Paracetamol,Warfarin,Major,Increased bleeding risk,https://pubmed.ncbi.nlm.nih.gov/654321
